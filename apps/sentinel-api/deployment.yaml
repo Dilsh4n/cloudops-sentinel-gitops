@@ -25,7 +25,7 @@ spec:
     spec:
       containers:
       - name: sentinel-api
-        image: ghcr.io/dilsh4n/cloudops-sentinel@sha256:975a5a9717c5ea04be55539390b75aca4bada45c576461c25442f4f3e9a1a585
+        image: ghcr.io/dilsh4n/cloudops-sentinel@sha256:99476a3e32372cf39c2c54d08448a4dd774c79a01704b95f78ea63ffedb0d7ab
         imagePullPolicy: Always
         ports:
         - containerPort: 8000
